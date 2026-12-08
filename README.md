@@ -1,5 +1,7 @@
-# Vipul Gupta
+# ECO-SYS Binary Artifact Registry
 
-![ Vipul Gupta ](https://github.com/vipulgupta2048.png?size=200)
+**Domain:** Firmware, operating systems, and binaries
 
-GitHub profile: https://github.com/vipulgupta2048
+**Project concept:** Improve inventory, validation, integrity checks, diagnostics, and lifecycle management for system artifacts.
+
+**Status:** Concept repository for the ECO-SYS ecosystem. This repository does not yet claim a production implementation.
