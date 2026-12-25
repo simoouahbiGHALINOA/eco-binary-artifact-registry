@@ -1,5 +1,5 @@
 {
-  "name": "eco-binary-artifact-registry",
+  "name": "@eco/binary-artifact-registry",
   "private": true,
   "version": "1.0.0",
   "license": "MIT",
